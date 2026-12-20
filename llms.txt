@@ -39,6 +39,9 @@ Integration of AI-powered product search, intelligent recommendations, automated
 ### Headless Commerce
 Hydrogen and Remix-based headless storefronts using the Storefront API. Custom frontends with Shopify as the commerce backend.
 
+## Who it's for
+Brands without an in-house dev team, or with a small team that needs senior Shopify engineers.
+
 ## How We Work
 1. A quick call — or just an email — to understand your store, your stack, and what's holding you back.
 2. We embed in your workflow, ship to preview themes, and iterate fast. You'll see real code in days, not weeks.
